@@ -1,6 +1,7 @@
 import './index.css'
 
-const Header = ({cartItems, restaurantName}) => { // FIXED
+const Header = ({cartItems, restaurantName}) => {
+  // FIXED
   const getCartItemsCount = () =>
     cartItems.reduce((acc, item) => acc + item.quantity, 0)
 
@@ -24,8 +25,8 @@ const Header = ({cartItems, restaurantName}) => { // FIXED
 
   return (
     <header className="p-4 d-flex flex-row align-items-center nav-header">
-        <Header cartItems={cartItems} restaurantName={restaurantName} /> // FIXED
-        <div className="d-flex flex-row align-items-center ms-auto">
+      <Header cartItems={cartItems} restaurantName={restaurantName} /> // FIXED
+      <div className="d-flex flex-row align-items-center ms-auto">
         <p className="mt-0 mb-0 me-2 d-none d-sm-block my-orders-text">
           My Orders
         </p>
